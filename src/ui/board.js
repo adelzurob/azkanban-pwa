@@ -12,7 +12,8 @@
 
 import { findBoard, collectBoardTags } from "../mutations.js";
 
-const PRIORITY_LABELS = ["", "Low", "Med", "High"];
+// Indexed by the Priority values in AZKanban.py: 1 is the MOST urgent.
+const PRIORITY_LABELS = ["", "P1 Critical", "P2 High", "P3 Medium"];
 
 // Per-board tag filter state: boardId -> Set<lowercased tag>. Lives only in
 // memory; resets when the user closes the PWA. Lower-casing the keys lets

@@ -8,11 +8,12 @@
 
 import { findCard } from "../mutations.js";
 
+// Values must match the Priority enum in AZKanban.py: 1 is the MOST urgent.
 const PRIORITY_OPTIONS = [
   { value: 0, label: "None" },
-  { value: 1, label: "Low" },
-  { value: 2, label: "Medium" },
-  { value: 3, label: "High" },
+  { value: 3, label: "P3 Medium" },
+  { value: 2, label: "P2 High" },
+  { value: 1, label: "P1 Critical" },
 ];
 
 function emptyChildren(node) {

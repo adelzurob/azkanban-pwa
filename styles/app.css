@@ -12,9 +12,10 @@
   --success: #9ece6a;
   --warning: #e0af68;
   --error: #f7768e;
-  --priority-low: #9ece6a;
-  --priority-med: #e0af68;
-  --priority-high: #f7768e;
+  /* Same values and colors as Priority in AZKanban.py (1 is most urgent). */
+  --priority-1: #f7768e;
+  --priority-2: #ff9e64;
+  --priority-3: #e0af68;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
   --radius: 10px;
   --safe-top: env(safe-area-inset-top, 0px);
@@ -393,9 +394,9 @@ button {
 .card-item:hover { border-color: var(--accent); }
 .card-item:active { transform: scale(0.99); }
 
-.card-item.priority-1 { border-left-color: var(--priority-low); }
-.card-item.priority-2 { border-left-color: var(--priority-med); }
-.card-item.priority-3 { border-left-color: var(--priority-high); }
+.card-item.priority-1 { border-left-color: var(--priority-1); }
+.card-item.priority-2 { border-left-color: var(--priority-2); }
+.card-item.priority-3 { border-left-color: var(--priority-3); }
 
 .card-item.card-completed {
   opacity: 0.6;
@@ -422,9 +423,9 @@ button {
 .card-priority {
   font-weight: 500;
 }
-.priority-text-1 { color: var(--priority-low); }
-.priority-text-2 { color: var(--priority-med); }
-.priority-text-3 { color: var(--priority-high); }
+.priority-text-1 { color: var(--priority-1); }
+.priority-text-2 { color: var(--priority-2); }
+.priority-text-3 { color: var(--priority-3); }
 
 .card-subtasks {
   color: var(--text-secondary);
@@ -551,9 +552,9 @@ select.field-input {
   border-color: var(--accent);
 }
 
-.priority-bg-1.chip-active { background: var(--priority-low); color: white; border-color: var(--priority-low); }
-.priority-bg-2.chip-active { background: var(--priority-med); color: white; border-color: var(--priority-med); }
-.priority-bg-3.chip-active { background: var(--priority-high); color: white; border-color: var(--priority-high); }
+.priority-bg-1.chip-active { background: var(--priority-1); color: white; border-color: var(--priority-1); }
+.priority-bg-2.chip-active { background: var(--priority-2); color: white; border-color: var(--priority-2); }
+.priority-bg-3.chip-active { background: var(--priority-3); color: white; border-color: var(--priority-3); }
 
 .chip-tag {
   cursor: default;
